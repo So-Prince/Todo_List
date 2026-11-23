@@ -1,0 +1,64 @@
+{
+    "Isaacs Daniels": [
+        {
+            "Item": "add project",
+            "Completed": false,
+            "DateAdded": "2026-09-28",
+            "EditedTime": "2026-10-12 11:59:03"
+        },
+        {
+            "Item": "call family",
+            "Completed": true,
+            "DateAdded": "2026-09-28",
+            "DateCompleted": "2026-09-28 15:42:24"
+        },
+        {
+            "Item": "Read contract script",
+            "Completed": true,
+            "DateAdded": "2026-10-07 14:49:05",
+            "DateCompleted": "2026-10-07 14:49:43",
+            "EditedTime: ": "2026-10-07 16:14:05"
+        },
+        {
+            "Item": "Apply for internship",
+            "Completed": false,
+            "DateAdded": "2026-10-07 16:36:57"
+        }
+    ],
+    "Patrick Chukwu": [
+        {
+            "Item": "teach kids biuda",
+            "Completed": false,
+            "DateAdded": "2026-09-28"
+        },
+        {
+            "Item": "summer tech camp",
+            "Completed": true,
+            "DateAdded": "2026-09-28",
+            "DateCompleted": "2026-09-28 15:44:26"
+        }
+    ],
+    "Uchenna": [
+        {
+            "Item": "stock-shop goods",
+            "Completed": false,
+            "DateAdded": "2026-09-29 10:19:45"
+        },
+        {
+            "Item": "visit Aba",
+            "Completed": true,
+            "DateAdded": "2026-09-29 10:20:00",
+            "DateCompleted": "2026-09-29 10:20:38"
+        }
+    ],
+    "Dfdl": [],
+    "Amad Abdullahi": [],
+    "Dlfidfkd": [],
+    "Umar": [
+        {
+            "Item": "Lunch",
+            "Completed": false,
+            "DateAdded": "2026-10-12 12:15:38"
+        }
+    ]
+}
